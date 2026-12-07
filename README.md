@@ -25,7 +25,7 @@
 
 ## About me
 
-I am a **DevOps Engineer at Omobio** working across production infrastructure, distributed systems, telecom signalling, backend services, automation, and reliability engineering.
+I am a **DevOps Engineer** working across production infrastructure, distributed systems, telecom signalling, backend services, automation, and reliability engineering.
 
 My strongest area is cross-layer troubleshooting. A production issue can begin in a packet capture, move through **M3UA → SCCP → TCAP → MAP**, appear inside a distributed Erlang service, touch Redis or MariaDB, and finally surface as an application or infrastructure problem. I enjoy following that path end to end and fixing the real failure rather than only the visible symptom.
 
